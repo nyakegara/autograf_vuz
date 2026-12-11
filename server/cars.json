@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "name": "Nord S6",
+    "year": 2024,
+    "mileage": 18000,
+    "price": 3290000,
+    "body": "седан",
+    "image": "assets/car-01.webp",
+    "description": "Седан для ежедневных поездок по городу и трассе."
+  },
+  {
+    "id": 2,
+    "name": "Nord S4",
+    "year": 2023,
+    "mileage": 25000,
+    "price": 2850000,
+    "body": "седан",
+    "image": "assets/car-02.webp",
+    "description": "Компактный седан для города с умеренным расходом топлива."
+  },
+  {
+    "id": 3,
+    "name": "Meridian A5",
+    "year": 2022,
+    "mileage": 38000,
+    "price": 2990000,
+    "body": "седан",
+    "image": "assets/car-03.webp",
+    "description": "Просторный седан для поездок с семьёй."
+  },
+  {
+    "id": 4,
+    "name": "Vektor GT",
+    "year": 2024,
+    "mileage": 12000,
+    "price": 3760000,
+    "body": "седан",
+    "image": "assets/car-04.webp",
+    "description": "Седан с мощным двигателем для активной езды."
+  },
+  {
+    "id": 5,
+    "name": "Terra X3",
+    "year": 2023,
+    "mileage": 29000,
+    "price": 3350000,
+    "body": "кроссовер",
+    "image": "assets/car-05.webp",
+    "description": "Кроссовер для города и поездок за город."
+  },
+  {
+    "id": 6,
+    "name": "Terra X5",
+    "year": 2023,
+    "mileage": 31500,
+    "price": 3680000,
+    "body": "кроссовер",
+    "image": "assets/car-06.webp",
+    "description": "Кроссовер с вместительным салоном для семьи."
+  },
+  {
+    "id": 7,
+    "name": "Argo Family",
+    "year": 2022,
+    "mileage": 42000,
+    "price": 3490000,
+    "body": "кроссовер",
+    "image": "assets/car-07.webp",
+    "description": "Автомобиль с кузовом кроссовер для ежедневных поездок."
+  },
+  {
+    "id": 8,
+    "name": "Pulse H2",
+    "year": 2024,
+    "mileage": 15000,
+    "price": 2410000,
+    "body": "хэтчбек",
+    "image": "assets/car-08.webp",
+    "description": "Автомобиль с кузовом хэтчбек для ежедневных поездок."
+  },
+  {
+    "id": 9,
+    "name": "Pulse Sport",
+    "year": 2023,
+    "mileage": 21000,
+    "price": 2890000,
+    "body": "хэтчбек",
+    "image": "assets/car-09.webp",
+    "description": "Автомобиль с кузовом хэтчбек для ежедневных поездок."
+  },
+  {
+    "id": 10,
+    "name": "Atlas Tour",
+    "year": 2022,
+    "mileage": 44000,
+    "price": 2970000,
+    "body": "универсал",
+    "image": "assets/car-10.webp",
+    "description": "Автомобиль с кузовом универсал для ежедневных поездок."
+  },
+  {
+    "id": 11,
+    "name": "Vektor C2",
+    "year": 2024,
+    "mileage": 11000,
+    "price": 4320000,
+    "body": "купе",
+    "image": "assets/car-11.webp",
+    "description": "Автомобиль с кузовом купе для ежедневных поездок."
+  },
+  {
+    "id": 12,
+    "name": "Volta E7",
+    "year": 2025,
+    "mileage": 7200,
+    "price": 4150000,
+    "body": "электромобиль",
+    "image": "assets/car-12.webp",
+    "description": "Автомобиль с кузовом фастбек для ежедневных поездок."
+  },
+  {
+    "id": 13,
+    "name": "Nord S6 Comfort",
+    "year": 2022,
+    "mileage": 48000,
+    "price": 2590000,
+    "body": "седан",
+    "image": "assets/car-01.webp",
+    "description": "Версия Nord S6 с большим пробегом и более доступной ценой."
+  },
+  {
+    "id": 14,
+    "name": "Terra X3 City",
+    "year": 2024,
+    "mileage": 19000,
+    "price": 3590000,
+    "body": "кроссовер",
+    "image": "assets/car-05.webp",
+    "description": "Городская версия Terra X3 с небольшим пробегом."
+  },
+  {
+    "id": 15,
+    "name": "Pulse H2 Active",
+    "year": 2023,
+    "mileage": 33000,
+    "price": 2190000,
+    "body": "хэтчбек",
+    "image": "assets/car-08.webp",
+    "description": "Компактный хэтчбек Pulse H2 для повседневных поездок."
+  }
+]

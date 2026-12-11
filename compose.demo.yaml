@@ -1,0 +1,22 @@
+services:
+  web:
+    build: .
+    environment:
+      DATABASE_PATH: /app/data/autograph.db
+      COOKIE_SECURE: "true"
+    volumes:
+      - autograph_demo_data:/app/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=5)"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+  tunnel:
+    image: cloudflare/cloudflared:latest
+    command: tunnel --no-autoupdate --protocol http2 --url http://web:8000
+    depends_on:
+      web:
+        condition: service_healthy
+
+volumes:
+  autograph_demo_data:

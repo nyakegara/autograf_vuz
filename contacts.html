@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — Автограф</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="stylesheet" href="style.css?v=20261211-2">
+  <script src="script.js?v=20261211-2" defer></script>
+  <script src="server-ui.js?v=20261211-2" defer></script>
+</head>
+<body>
+  <header class="site-header"><div class="header-inner"><a class="brand" href="index.html"><img src="assets/logo.svg" alt="Логотип Автограф"><span>Автограф</span></a><div class="city-wrap"><button class="header-city" type="button" aria-label="Выбрать город" aria-expanded="false" aria-controls="city-menu"><span class="city-name">Санкт-Петербург</span> <small class="city-chevron" aria-hidden="true"></small></button><div class="city-menu" id="city-menu" hidden><strong>Выберите город</strong><div class="city-list"><button class="city-option" type="button" data-city="Санкт-Петербург">Санкт-Петербург</button><button class="city-option" type="button" data-city="Москва">Москва</button><button class="city-option" type="button" data-city="Новосибирск">Новосибирск</button><button class="city-option" type="button" data-city="Екатеринбург">Екатеринбург</button><button class="city-option" type="button" data-city="Казань">Казань</button><button class="city-option" type="button" data-city="Нижний Новгород">Нижний Новгород</button><button class="city-option" type="button" data-city="Самара">Самара</button><button class="city-option" type="button" data-city="Челябинск">Челябинск</button><button class="city-option" type="button" data-city="Ростов-на-Дону">Ростов-на-Дону</button><button class="city-option" type="button" data-city="Краснодар">Краснодар</button></div></div></div><nav id="site-nav"><a href="index.html">Главная</a><a href="catalog.html">Каталог</a><a href="compare.html">Сравнение <span class="compare-badge" hidden>0</span></a></nav><a class="header-account" href="auth.html">Личный кабинет</a><a class="header-contact" href="contacts.html"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><span>Связаться с нами</span></a></div></header>
+  <main class="page contacts-page"><div class="contacts-layout"><section class="contact-info"><h1>Контакты</h1><p class="contact-lead">Напишите нам или оставьте сообщение через форму.</p><div class="contact-facts"><div><span>Адрес</span><p>Санкт-Петербург, 1-я Красноармейская улица, дом 1, БГТУ «ВОЕНМЕХ»</p></div><div><span>Телефон</span><p>+7 (812) 555-12-12</p></div><div><span>Почта</span><p>roflanzdorova@mail.ru</p></div><div><span>Режим работы</span><p>Ежедневно, 09:00–21:00</p></div></div></section><section class="contact-form-panel"><h2>Обратная связь</h2><p>Сообщение сохранится в вашем личном кабинете.</p><form id="contact-form" class="contact-form" novalidate><div class="field"><label for="name">Имя</label><input id="name" type="text"><small class="error" id="name-error"></small></div><div class="field"><label for="email">Почта</label><input id="email" type="email"><small class="error" id="email-error"></small></div><div class="field"><label for="message">Сообщение</label><textarea id="message"></textarea><small class="error" id="message-error"></small></div><button type="submit">Отправить</button></form><p id="contact-result"></p></section></div></main>
+  <footer><div class="page">Автограф · Санкт-Петербург · 2026</div></footer>
+</body>
+</html>
+
+
+
+
